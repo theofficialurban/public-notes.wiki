@@ -1,6 +1,8 @@
 # (()) Characters
 ## Download ZIP
 [Funny Characters.zip](https://github.com/user-attachments/files/19063404/Funny.Characters.zip)
+## Telegram Sticker Pack (Source)
+[Telegram Pack Here](https://t.me/addstickers/LeMerchantPack)
 ---
 ## Raw Images
 ![1](https://github.com/user-attachments/assets/b280efa0-b87c-44f5-a756-7a23fa701de0)
@@ -37,4 +39,4 @@
 ---
 ## New Additions (Not In ZIP *yet*)
 ![Goy](https://github.com/user-attachments/assets/c8a914eb-fd06-4d74-b415-ce86385c5c1a)
-
+![NotMe](https://github.com/user-attachments/assets/8e3aee74-7ed1-43d6-a2df-823f860d52ad)
