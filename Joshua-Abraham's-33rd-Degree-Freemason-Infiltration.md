@@ -7,26 +7,26 @@ Make sure to check out his X page. Joshua Abraham, Son of Larry Abraham, author 
 
 Read these books in this order for a more complete understanding of the Masonic Craft. There are no short cuts. You must read all these books front to back for a successful infiltration. This way, you will never have to take the Masonic “Oath of Light” and bind your soul to the Brotherhood on the checkered floor of the Lodge (Mathew [5:36](https://x.com/JoshuaAbraham33/status/1845029524838211990?t=336) KJV). Masonry is a fraternity of knowledge. Now you can defeat them at their own game.
 
--1611 King James Bible 
--The Quran 
--The Encyclopedia of Free Masonry volumes 1 & 2 - Albert Mackey 
--The Monitor of the Lodge: Monitorial Instructions of the Three Degrees of Free Masonry 
--The Secret Teachings of All Ages - Manley P Hall 
--Lectures on Ancient Philosophy - Manley P Hall 
--The Lost Keys of Free Masonry - Manley P Hall 
--The Secret Destiny of America - Manley P Hall 
--Morals and Dogma - Albert Pike 
--The Secret Doctrine volumes 1 & 2 - Helena Blavatsky 
--The Book of the Law - Aleister Crowley 
--Masonry Beyond the Light - William Schnoebelen 
--Solomons Builders - Christopher Hodapp 
--The Hiram Key - Christopher Knight & Robert Lomas 
--The Kybalion: Hermetic Philosophy - Three Initiates Centenary Edition
+- 1611 King James Bible 
+- The Quran 
+- The Encyclopedia of Free Masonry volumes 1 & 2 - Albert Mackey 
+- The Monitor of the Lodge: Monitorial Instructions of the Three Degrees of Free Masonry 
+- The Secret Teachings of All Ages - Manley P Hall 
+- Lectures on Ancient Philosophy - Manley P Hall 
+- The Lost Keys of Free Masonry - Manley P Hall 
+- The Secret Destiny of America - Manley P Hall 
+- Morals and Dogma - Albert Pike 
+- The Secret Doctrine volumes 1 & 2 - Helena Blavatsky 
+- The Book of the Law - Aleister Crowley 
+- Masonry Beyond the Light - William Schnoebelen 
+- Solomons Builders - Christopher Hodapp 
+- The Hiram Key - Christopher Knight & Robert Lomas 
+- The Kybalion: Hermetic Philosophy - Three Initiates Centenary Edition
 
 THE SECRET CODE WORDS OF FREE MASONRY: 
--1st degree Entered Apprentice: “Boaz” (1Kings [7:21](https://x.com/JoshuaAbraham33/status/1845029524838211990?t=441) KJV) 
--2nd degree Fellow Craft: “Jachin” (2Chronicles [3:17](https://x.com/JoshuaAbraham33/status/1845029524838211990?t=197) KJV) 
--3rd degree Master Mason: “Tubal-Cain” (Genesis [4:22](https://x.com/JoshuaAbraham33/status/1845029524838211990?t=262) KJV) 
+- 1st degree Entered Apprentice: “Boaz” (1Kings [7:21](https://x.com/JoshuaAbraham33/status/1845029524838211990?t=441) KJV) 
+- 2nd degree Fellow Craft: “Jachin” (2Chronicles [3:17](https://x.com/JoshuaAbraham33/status/1845029524838211990?t=197) KJV) 
+- 3rd degree Master Mason: “Tubal-Cain” (Genesis [4:22](https://x.com/JoshuaAbraham33/status/1845029524838211990?t=262) KJV) 
 The Secret Word of The Master Mason “Mahabone”
 
 Isaiah 28:16 Therefore thus saith the Lord God, Behold, I lay in Zion for a foundation a stone, a tried stone, a precious corner stone, a sure foundation: he that believeth shall not make haste.
@@ -36,21 +36,21 @@ Isaiah 28:16 Therefore thus saith the Lord God, Behold, I lay in Zion for a fou
 
 (this is how the high degree Free Masons read/interpret the King James Bible in the high degree Masonic book/Bible studies) 
 
--Jehovah/God - Leader of the Pleiadian humanoid aliens stationed in our solar system/Captain of the New Jerusalem mothership 
--Jesus/Yeshua - only son of Jehovah and second in command of the New Jerusalem mothership 
--Angels - Pleiadian humanoid alien race 
--Chariots of Fire - UFO’s/UAP’s 
--Star of Bethlehem - Spaceship of The Order of the Melchizedek fleet 
--The New Jerusalem - Mothership of the Pleiadian humanoid aliens stationed race 
--Virgin Birth - In vitro fertilization 
--Prophets - People chosen by the Pleiadian humanoid aliens race 
--Biblical Miracles - Advanced occult knowledge/Ancient alien technology 
--Demons/Fallen Angels - Exiled Pleiadians “Anunnaki” who made an alliance with the Reptilians, Insectiods, & Grey aliens from the Orion constellation 
--Heaven - The New Jerusalem mothership 
--Lucifer - Exiled Pleiadian 
--Hell/Sheol - Sun inside the Hollow Earth 
--Garden of Eden - Hollow Earth/Land of Agartha 
--Synagogue of Satan - global Luciferian Brotherhood of secret societies
+- `Jehovah/God` - Leader of the Pleiadian humanoid aliens stationed in our solar system/Captain of the New Jerusalem mothership 
+- `Jesus/Yeshua` - only son of Jehovah and second in command of the New Jerusalem mothership 
+- `Angels` - Pleiadian humanoid alien race 
+- `Chariots of Fire` - UFO’s/UAP’s 
+- `Star of Bethlehem` - Spaceship of The Order of the Melchizedek fleet 
+- `The New Jerusalem` - Mothership of the Pleiadian humanoid aliens stationed race 
+- `Virgin Birth` - In vitro fertilization 
+- `Prophets` - People chosen by the Pleiadian humanoid aliens race 
+- `Biblical Miracles` - Advanced occult knowledge/Ancient alien technology 
+- `Demons/Fallen Angels` - Exiled Pleiadians “Anunnaki” who made an alliance with the Reptilians, Insectiods, & Grey aliens from the Orion constellation 
+- `Heaven` - The New Jerusalem mothership 
+- `Lucifer` - Exiled Pleiadian 
+- `Hell/Sheol` - Sun inside the Hollow Earth 
+- `Garden of Eden` - Hollow Earth/Land of Agartha 
+- `Synagogue of Satan` - global Luciferian Brotherhood of secret societies
 
 ---
 # THE ANCIENT ROYAL SECRET OF 33rd DEGREE FREE MASONRY
@@ -63,13 +63,13 @@ The Ancient Royal Secret lies within the Four Holy Books of 33rd degree Free Mas
 
 ## The Force Powers of 33rd degree Free Masonry are as such:
 
--King James Bible: The Book Of Man and Water; holds the power of healing others. This Spiritual Gift known as “The Power of the Apostles” and is found in 1Corinthians 12:1-11 
+- King James Bible: The Book Of Man and Water; holds the power of healing others. This Spiritual Gift known as “The Power of the Apostles” and is found in 1Corinthians 12:1-11 
 
--The Book of the Law: The Book of the Eagle and Air; holds the power of controlling others without their knowledge through demonic Magick. This is found in the Third Teaching verses 70-72 
+- The Book of the Law: The Book of the Eagle and Air; holds the power of controlling others without their knowledge through demonic Magick. This is found in the Third Teaching verses 70-72 
 
--The Quran: The Book of the Lion and Fire; holds the power of controlling others by the power of submission . This is found in Surah [5:33](https://x.com/JoshuaAbraham33/status/1843117513636466847?t=333) 
+- The Quran: The Book of the Lion and Fire; holds the power of controlling others by the power of submission . This is found in Surah [5:33](https://x.com/JoshuaAbraham33/status/1843117513636466847?t=333) 
 
--The Bhagavad Gita & The Holy Vedas: The Book of the Ox and Earth; holds the power of healing oneself. This is found in the Fourteenth Teaching verse 4 in the Bhagavad Gita and in Artharva Veda-Kanda Ten
+- The Bhagavad Gita & The Holy Vedas: The Book of the Ox and Earth; holds the power of healing oneself. This is found in the Fourteenth Teaching verse 4 in the Bhagavad Gita and in Artharva Veda-Kanda Ten
 
 There are dark occult societies of the Brotherhood all over the world that don’t want us to know what we are truly capable of. They don’t want us to know that the things we suspect that are extraordinary about ourselves are in fact absolutely real. The last thing these dark people want is for us to know the truth. They know that the profane sheeple who don’t read the ancient texts, will never awaken to what they could be. And that, is the ultimate source of their power and control, our spiritual laziness. Whoever, these people that don’t want us to know the truth know that if the day comes when we seek after the knowledge, they will lose all their power. And this is why we see so many distractions to keep us away from the books.
 
@@ -88,20 +88,20 @@ Metatron is the scribe of God. He is seated to the left, behind the throne of th
 
 After speaking with a member of his immediate family, his former and current employees, and several high ranking Texas Free Masons, there is a lot that people don’t know about Alexander Emeric Jones.
 
--"Alex Jones" in occult Kaballah Gematria equals 33 
--Alex Jones hired Molly Maroney a former analyst for the Zionist controlled C.I.A. front company "Stratfor" as Editor-In-Chief of Infowars 
--Alex’s lawyer Randall Wilhite went on record saying “Alex is a showman and simply playing a character” 
--Alex’s First Amendment lawyer Marc Randazza is the same lawyer that defends the Satanic Temple 
--Alex & his father David Jones D.D.S. are high ranking Free Masons hence the “widows son” skull & dagger on the set of Infowars to signal to other Masons where his allegiance truly lies 
--Alex Jones’s first jewish wife Kelly Nichols is the daughter of an Israeli Mossad agent 
--All four of Alex's children have dual citizenship in the USA and in the Zionist apartheid state of Israel 
--Infowars mandates that all their employees sign Non Disclosure Agreements silencing their employees from speaking out against Alex while claiming to be a “free speech” platform 
--Greg Reese made a video about Altiyan Childs, winner of Australia’s X Factor Season 1. After his win he was initiated into the Free Masons. When he left the Brotherhood he exposed Alex as a Free Mason and controlled opposition. Greg also made a video about William Cooper who also exposed Alex as controlled opposition 
--Alex Jones’s current second jewish wife Erika Wulff is a former prostitute nicknamed “Anja” who posted her adds on [http://SugarNights.com](https://t.co/294e22FsD4) 
--The Jones family are multimillionaires that own over 50,000 acres of land with over 300 Chevron Oil Corporation pump jacks in Freestone County TX while claiming to always need funds to stay in operation 
--Alex went on record saying “I wanna go on the record and make this clear, I fully support the state of Israel" 
--Show host Chase Geiser is a 32nd degree Free Mason 
--Jones admitted in the Sandy Hook case, while on the stand, that Steve Pieczenik who worked for the CIA and Henry Kissinger wrote his show script claiming that the children and parents were crisis actors and that no children died.
+- "Alex Jones" in occult Kaballah Gematria equals 33 
+- Alex Jones hired Molly Maroney a former analyst for the Zionist controlled C.I.A. front company "Stratfor" as Editor-In-Chief of Infowars 
+- Alex’s lawyer Randall Wilhite went on record saying “Alex is a showman and simply playing a character” 
+- Alex’s First Amendment lawyer Marc Randazza is the same lawyer that defends the Satanic Temple 
+- Alex & his father David Jones D.D.S. are high ranking Free Masons hence the “widows son” skull & dagger on the set of Infowars to signal to other Masons where his allegiance truly lies 
+- Alex Jones’s first jewish wife Kelly Nichols is the daughter of an Israeli Mossad agent 
+- All four of Alex's children have dual citizenship in the USA and in the Zionist apartheid state of Israel 
+- Infowars mandates that all their employees sign Non Disclosure Agreements silencing their employees from speaking out against Alex while claiming to be a “free speech” platform 
+- Greg Reese made a video about Altiyan Childs, winner of Australia’s X Factor Season 1. After his win he was initiated into the Free Masons. When he left the Brotherhood he exposed Alex as a Free Mason and controlled opposition. Greg also made a video about William Cooper who also exposed Alex as controlled opposition 
+- Alex Jones’s current second jewish wife Erika Wulff is a former prostitute nicknamed “Anja” who posted her adds on [http://SugarNights.com](https://t.co/294e22FsD4) 
+- The Jones family are multimillionaires that own over 50,000 acres of land with over 300 Chevron Oil Corporation pump jacks in Freestone County TX while claiming to always need funds to stay in operation 
+- Alex went on record saying “I wanna go on the record and make this clear, I fully support the state of Israel" 
+- Show host Chase Geiser is a 32nd degree Free Mason 
+- Jones admitted in the Sandy Hook case, while on the stand, that Steve Pieczenik who worked for the CIA and Henry Kissinger wrote his show script claiming that the children and parents were crisis actors and that no children died.
 
 ---
 # THE RETURN OF JESUS ACCORDING TO THE FREE MASONS
