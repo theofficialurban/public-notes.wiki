@@ -34,3 +34,7 @@
 ![suit](https://github.com/user-attachments/assets/1e612820-4b58-43d8-a730-190ce53754a7)
 ![usa](https://github.com/user-attachments/assets/46651104-d62f-4c9a-b4ab-0bf461282bdb)
 ![vampire](https://github.com/user-attachments/assets/aa4196f5-0f6d-4b27-90cc-4a020973df7a)
+---
+## New Additions (Not In ZIP *yet*)
+![Goy](https://github.com/user-attachments/assets/c8a914eb-fd06-4d74-b415-ce86385c5c1a)
+
