@@ -1,3 +1,7 @@
+# Free PDF EBook
+[Jesuit Order as Synagogue of Jews.pdf](https://github.com/user-attachments/files/19083012/Jesuit.Order.as.Synagogue.of.Jews.pdf)
+
+---
 
 # **Briefing Document: "Jesuit Order as Synagogue of Jews"**
 
