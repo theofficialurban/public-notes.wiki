@@ -111,3 +111,25 @@ The Book of the Watchers is considered to be from about 300-200 B.C., while the 
 # *What happened thirty days after Enoch spoke?*
 
 Thirty days after Enoch spoke, an angel was sent to take him from earth and from his sons and bring him to God. This occurred after Enoch spent the thirty days in his house, during which he was to tell his sons and all his household what was spoken by God. They were to read and absorb the books of his writing. **After this thirty-day period, Enoch was taken from the earth**.
+---
+# *What is the core themes and outline of the first book of enoch*
+
+The core themes of the first Book of Enoch relate to **visions of judgment, righteousness, the fall of angels, and cosmic order**. It presents itself as a message from Enoch to future generations, particularly the righteous and elect, offering wisdom and blessings while forewarning of tribulation for the wicked. The first Book of Enoch is a composite of several manuscripts by various authors. It consists of five distinct sections:
+
+Outline of 1 Enoch's Sections and Themes:
+
+- **(1 Enoch 1-36) - The Book of Watchers:** This section addresses the **fall of the Watchers** (angels) who cohabitated with women and produced giants, leading to great destruction on Earth. It also contains **visions of judgment** and descriptions of the places of punishment for the wicked.
+- **(1 Enoch 37-71) - The Book of Parables (Similitudes of Enoch):** Contains parables and **metaphorical visions** that describe the fate of the righteous and the wicked, the coming of the **Elect One**, and the **final judgment**. The "Elect One" is a significant term found multiple times in the Book of Enoch, used to describe one who shall "sit upon the throne of glory" and "dwell in the midst of them".
+- **(1 Enoch 72-82) - The Book of the Heavenly Luminaries (Astronomical Book):** Focuses on **cosmology and astronomy**, detailing the movements of the sun, moon, and stars, and their relationship to the seasons and the calendar. Uriel, a holy angel, explains these phenomena to Enoch.
+- **(1 Enoch 83-90) - The Dream Visions (Book of Dreams):** Presents **historical events in allegorical form**, often using animals to represent people or groups. It includes visions of the history of Israel, the judgment of the fallen angels, and the establishment of a new world order.
+- **(1 Enoch 91-108) - The Epistle of Enoch:** This section provides **ethical teachings and warnings** to Enoch's children and future generations. It emphasizes the importance of righteousness, wisdom, and adherence to God's laws. It also touches on the final judgment and the rewards awaiting the righteous.
+
+Date of Composition:
+
+- The Book of the Watchers is considered to be from about 300-200 B.C., while the Book of Parables is considered to be from the end of the 1st century B.C..
+
+Other important aspects of 1 Enoch include:
+
+- **The coming kingdom**: The book describes a time when all humans will be righteous and offer adoration to God, and the earth will be cleansed of sin and torment.
+- **Enoch's role as a messenger**: After spending thirty days instructing his sons, Enoch was taken by an angel.
+- **The most complete text**: The most complete text of 1 Enoch is the Ethiopian copy.
