@@ -133,3 +133,88 @@ Other important aspects of 1 Enoch include:
 - **The coming kingdom**: The book describes a time when all humans will be righteous and offer adoration to God, and the earth will be cleansed of sin and torment.
 - **Enoch's role as a messenger**: After spending thirty days instructing his sons, Enoch was taken by an angel.
 - **The most complete text**: The most complete text of 1 Enoch is the Ethiopian copy.
+---
+# *Who is the elect one?*
+
+The "Elect One" is a significant figure described in the Book of Enoch. The term appears fourteen times in the Book of Enoch.
+
+Key aspects of the Elect One:
+
+- **Role and Authority**: The Elect One is prophesied to "sit upon the throne of glory" and "dwell in the midst of them".
+- **Connection to Jesus**: Some interpret the "voice out of the cloud" in the Gospels as a reference to the "Elect One" promised in the Book of Enoch. In Luke 9:35, the original Greek reads, "This is my Son, the Elect One".
+- **Association with Righteousness**: The Elect One is associated with righteousness and will cause the house of His congregation to appear. Righteousness shall prevail in his days, and the righteous and elect will be innumerable before Him forever.
+- **Judgement**: The Elect One shall sit on the throne of glory and judge the works of the righteous. The angel explains that all things seen by Enoch shall serve the authority of His Messiah, so that he may be powerful and mighty on the earth.
+- **Transformation and Dwelling**: God will cause the Elect One to dwell among the righteous, transform heaven into an eternal blessing and light, and transform the earth into a blessing for the elect to dwell on.
+- **Hiding and Revelation**: The Son of Man, who is the Elect One, was hidden from the beginning, preserved by the Most High, and revealed to the elect.
+- **Worship**: All who dwell on earth shall fall down and worship before the Elect One and will praise and bless and sing and celebrate the Lord of spirits.
+- **Source of Wisdom and Righteousness**: The Son of Man has righteousness and reveals all hidden treasures because the Lord of spirits has chosen him. The Elect One stands before the Lord of spirits, and his glory is forever.
+- **Savior**: In those days, the Elect One shall arise and choose the righteous and holy from among them, for the day has drawn near that they should be saved. The Elect One's name was raised up to the Son of Man and to the Lord of spirits from among those who dwell on the earth.
+- **Light**: The righteous and elect ones before Him shall be as bright as fiery lights, and their mouth shall be full of blessing, and their lips shall praise the name of the Lord of spirits. The righteous shall be in the light of the sun, and the elect will be in the light of eternal life.
+
+---
+# *What materials become useless during judgement day?*
+
+During the days of judgment, according to the Book of Enoch, the following materials will become useless:
+
+- **Gold and silver** will not save anyone.
+- There will be **no iron for war**.
+- **Materials for breastplates** will be useless.
+- **Bronze** will be of no use.
+- **Tin** will be worthless.
+- **Lead** will not be desired.
+
+These materials will be destroyed from the face of the earth when the Elect One appears before the Lord of spirits. Kings who possess the land will be ashamed because they will not be able to save themselves on the day of anguish. They will be given over into the hands of the elect. They shall burn before the face of the holy and sink before the face of the righteous, and no trace of them shall be found anymore, for they have denied the Lord of spirits and His Anointed.
+
+---
+# *How do Watchers defile mankind, and why?*
+
+The Watchers defile mankind by several means, primarily by revealing heavenly secrets, teaching forbidden knowledge, and interbreeding with human women.
+
+The Book of Enoch details these transgressions:
+
+- **Lust and Interbreeding**: The angels, the sons of heaven, lusted after human women and took them as wives, which was against God's design. This defiled them and humanity.
+- **Teaching Forbidden Knowledge**: The Watchers taught humans forbidden knowledge such as the art of making weapons, charms, spells, root cuttings, astrology, and other crafts. Azazel, in particular, is said to have taught men to make swords, knives, shields, breastplates, metals, bracelets, ornaments, the use of antimony, precious stones, coloring and dyes. Semjaza taught the casting of spells and root-cuttings, Armaros taught counter-spells, Baraqijal taught astrology, Kokabel taught the constellations, Ezeqeel the knowledge of the clouds, Araqiel the signs of the earth, Shamsiel the signs of the sun, and Sariel the course of the moon.
+- **Corruption and Impiety**: This led to great impiety, turning away from God, fornication, corruption, and lawlessness.
+- **Bearing Giants**: The women bore giants who consumed the toil of men and devoured mankind, leading to sin against birds, beasts, reptiles, and fish. The giants began to devour one another's flesh and drink blood. The earth was filled with blood and unrighteousness.
+- **Revealing Secrets**: The Watchers revealed eternal secrets that were made and kept in heaven, which men were striving to learn.
+- **Sacrificing to Demons**: The spirits of the angels who had sex with women assumed many different forms, defiling mankind and leading them astray into sacrificing to demons as gods.
+
+The reasons the Watchers are said to have defiled mankind are:
+
+- **Breaking Divine Order**: The Watchers transgressed the commandments of the Lord. They abandoned their high, holy, and eternal heaven to engage in earthly desires, which was not their place.
+- **Defilement**: By having sex with women and begetting children with the blood of flesh, they defiled themselves, even though they were initially holy and spiritual.
+- **Unrighteousness**: Azazel taught all unrighteousness on earth. The Watchers' actions led to widespread sin, violence, and corruption.
+- **Lack of Peace**: As a consequence of their actions, the Watchers would have no peace or forgiveness of sin.
+- **Judgment**: The Most High said that Uriel is to go to the son of Lamech and the Lord commanded Raphael to bind Azazel and cast him into darkness.
+- **Corruption of the Earth**: The whole earth was corrupted through the works taught by Azazel, to whom all sin is ascribed.
+- **Desire for Eternal Life**: The Watchers hoped to live an eternal life, but their request would not be granted.
+- **Wronging Mankind**: The spirits of lust and the children of the Watchers wronged mankind, and they were to be destroyed. The earth was to be cleansed from all oppression, unrighteousness, sin, and godlessness.
+
+---
+# *What does the book of enoch say about the new world order?*
+
+The Book of Enoch describes a future new world order characterized by righteousness, peace, and the destruction or removal of evil and unrighteousness.
+
+Key aspects of this new world order, according to the Book of Enoch:
+
+- **Cleansing of the Earth**: The earth will be cleansed from all oppression, unrighteousness, sin, godlessness, and uncleanness.
+- **Universal Righteousness**: All children of men shall become righteous, and all nations shall offer adoration and praise to God.
+- **End of the Flood**: God promises never again to send another flood to destroy the earth.
+- **Truth and Peace**: Truth and peace shall be united throughout all the days of the world and throughout all the generations of men.
+- **Reversal of the Fall**: The earth will give back what has been entrusted to it, Sheol (the grave) will give back what it has received, and hell shall give back what it owes.
+- **The Elect One's Rule**: The Elect One will choose the righteous and holy, and will sit on His throne. All the secrets of wisdom and counsel shall pour from His mouth, for the Lord of spirits has given them to Him and has glorified Him.
+- **Destruction of Evil**: The kings of the earth and the strong who possess the land will be shamed, and they will be given into the hands of the elect. They shall burn before the face of the holy and sink before the face of the righteous, and no trace of them shall be found anymore. Hell (Sheol) shall devour the sinners in the presence of the elect.
+- **Uselessness of Material Wealth**: Gold and silver will not save anyone, and there will be no iron for war. Bronze, tin, and lead will be worthless and destroyed from the face of the earth when the Elect One appears.
+- **Light and Joy for the Righteous**: The righteous and elect shall be saved and never again see the face of the sinners and unrighteous. The Lord of spirits will abide over them, and they shall eat, lie down, and rise up with the Son of Man forever. The righteous and elect shall have risen from the earth and be clothed with garments of life.
+- **Judgment of the Fallen Angels**: The angels who have had sex with women shall stand in a valley until the day of the great judgment, in which they shall be judged and made an end of.
+- **Role of the Angels**: In the new world order, the angels return and gather together. God will appoint guardians from among the holy angels to guard the righteous as the apple of an eye, until He makes an end of all wickedness and all sin.
+- **The New House**: The righteous will acquire Houses because of their righteousness, and a House will be built for the Great King in Glory, forever.
+
+Additional points that add context:
+
+- **Allegorical Visions**: The Dream Visions section uses animals to represent people or groups, presenting historical events in allegorical form and envisioning the judgment of fallen angels and the establishment of a new world order.
+- **Ethical Teachings**: The Epistle of Enoch emphasizes righteousness, wisdom, and adherence to God's laws, providing ethical teachings and warnings to future generations.
+- **End of Transgression**: A generation of righteousness will arise, transgression will be destroyed, sin will pass away from the earth, and all manner of good will come on it.
+- **Divine Justice**: Sinners will perish in the day of unrighteousness, and the Most High is mindful of their destruction. The angels of heaven rejoice over their destruction.
+- **The Right Hand**: The right hand is a symbol of power and authority. God will deliver his children from among the nations of the world.
+- **Past and Future**: All the generations of the world and all their deeds (actions/ doings), both what they have done and what they will do until the end of all generations are recorded.
