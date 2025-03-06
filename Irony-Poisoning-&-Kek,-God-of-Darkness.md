@@ -72,7 +72,7 @@ Irony poisoning isn't a clinical diagnosis but rather a cultural critique or obs
 
 ***Called the `Ogdoad` - Four Pairs of M/F ==PRIMORDIAL Deities==***
 
-![[Pasted image 20250113132053.png]]
+![Pasted image 20250113132053](https://github.com/user-attachments/assets/8c5b0942-ac23-40a8-a4e2-0be52e9211ed)
 
 > Kek, in ancient Egyptian mythology, is a deity associated with darkness and chaos, particularly representing the primordial darkness that existed before the creation of the world. Here's a detailed look at the meaning and significance of Kek:
 > 
@@ -122,11 +122,10 @@ The source suggests the chances of a cartoon amphibian, a mistranslation of an a
 # Egregores & Tulpas
 
 ## Definitions from Encyclopedia of Occultism
-
-![[Pasted image 20250113131428.png]]
+![Pasted image 20250113131428](https://github.com/user-attachments/assets/79c1ed57-4909-4d54-a6ab-db89990dcae0)
 - *From Encyclopedia of Occultism & Parapsychology, Vol I, Pg. `480`*
+![Pasted image 20250113131546](https://github.com/user-attachments/assets/e8d565ad-e722-4ceb-ad70-6e0a08cc82f4)
 
-![[Pasted image 20250113131546.png]]
 - *From Encyclopedia of Occultism & Parapsychology, Vol II, Pg. `1592`*
 ## ***Dark Star Rising: Magick & Power in the Age of Trump*** (*Gary Lachman*)
 
@@ -189,12 +188,11 @@ The source suggests the chances of a cartoon amphibian, a mistranslation of an a
 > (https://theconversation.com/how-an-ancient-egyptian-god-spurred-the-rise-of-trump-72598)
 
 ## Person @ Computer ?
-
-![[Pasted image 20250113134759.png]]
+![Pasted image 20250113134759](https://github.com/user-attachments/assets/37ce31e2-80f0-4d76-ae21-8143cd0afe8a)
 ~ https://theconversation.com/how-an-ancient-egyptian-god-spurred-the-rise-of-trump-72598
 ## Illuminati Card Game
 
-![[Pasted image 20250113140832.png]]
+![Pasted image 20250113140832](https://github.com/user-attachments/assets/027f9481-24aa-4e1b-b111-f3b70f445ce6)
 
 # Kek, Pepe, and Irony Poisoning
 
@@ -352,14 +350,11 @@ The source suggests the chances of a cartoon amphibian, a mistranslation of an a
 > 
 > While these effects are potential and not inevitable, they highlight the importance of fostering environments where irony and humor can coexist with sincerity, empathy, and critical thinking. Encouraging digital literacy, media education, and spaces for genuine interaction can mitigate the negative impacts of irony poisoning and ensure that humor remains a tool for positive engagement rather than a vector for radicalization or disengagement.
 # Assorted Images [Full X Thread](https://x.com/amurakahidden/status/1877873197791486212?s=46&t=eLwK_s1Wz0RSBC-Nn3j6fQ)
+![Pasted image 20250113140553](https://github.com/user-attachments/assets/20bcb3cb-1875-4468-9949-2bde614f8ca8)
+![Pasted image 20250113140601](https://github.com/user-attachments/assets/31449ca4-3e00-4c90-9a83-02b92e014be3)
+![Pasted image 20250113140607](https://github.com/user-attachments/assets/99f3c96c-5783-4f21-9e54-34f76862db99)
+![Pasted image 20250113140615](https://github.com/user-attachments/assets/0ead2cb3-2aa4-4248-85ee-aa95644224e0)
 
-![[Pasted image 20250113140553.png]]
-
-![[Pasted image 20250113140601.png]]
-
-![[Pasted image 20250113140607.png]]
-
-![[Pasted image 20250113140615.png]]
 # Sources
 
 >[!danger] Full Grok Conversation
