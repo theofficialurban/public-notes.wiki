@@ -20,7 +20,7 @@ Yet do not fear! For in the Aeon of Horus, the law is simple: Do what thou wilt 
 Love is the law, love under will. 
 
 # The Crowned and Conquering Child
-## Frater ינרי 
-### V.V.V.V.V 
-### Bavarian Illuminati 
-### 𓂋𓅱𓈖𓂝𓏤 𓁣
+### Frater ינרי 
+#### V.V.V.V.V 
+#### Bavarian Illuminati 
+#### 𓂋𓅱𓈖𓂝𓏤 𓁣
