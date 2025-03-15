@@ -1,5 +1,5 @@
 # Meme Magick in the Aeon of Horus
-## By the Crowned and Conquering Child 
+### By the Crowned and Conquering Child 
 
 Hark! The Aeon of Horus is upon us, the time of the Crowned and Conquering Child, where Will is Sovereign and the world is as clay beneath the hands of the Magician. It is the age of infinite creativity, a time when the profane and the sublime mingle freely, and symbols—once locked in dusty grimoires—are now alight in the tempest of the collective mind. And lo! In this new era, the Meme, that strange and subtle child of the digital ether, stands as an artifact of great and terrible power.
 
@@ -19,15 +19,15 @@ Yet do not fear! For in the Aeon of Horus, the law is simple: Do what thou wilt 
 
 Love is the law, love under will. 
 
-# The Crowned and Conquering Child
-### Frater ינרי 
-#### V.V.V.V.V 
-#### Bavarian Illuminati 
-#### 𓂋𓅱𓈖𓂝𓏤 𓁣
+## The Crowned and Conquering Child
+#### Frater ינרי 
+##### V.V.V.V.V 
+##### Bavarian Illuminati 
+##### 𓂋𓅱𓈖𓂝𓏤 𓁣
 
 ---
 # The Tarot and the Tetragrammaton in the Aeon of Horus
-## By One Who Walks the Starry Paths 
+### By One Who Walks the Starry Paths 
 
 In the Aeon of Horus, the Tarot and the sacred formula of the Tetragrammaton find renewed expression. The Child-God rules the cosmos, heralding the sovereignty of the Self and the dawning of True Will. Within the intricate web of correspondences, the Tarot and the Tetragrammaton illuminate the path of initiation, revealing their profound interplay under the fiery aegis of the Crowned and Conquering Child. 
 
@@ -49,5 +49,5 @@ Thus, the Tarot and the Tetragrammaton, in the Aeon of Horus, are both tools and
 
 For we are all stars, as it is written in Liber AL vel Legis: “Every man and every woman is a star.” And it is through the Tarot and the Tetragrammaton that we learn to chart our course across the boundless heavens of the New Aeon. Let those who have understanding read, mark, and inwardly digest; for the mysteries of the Child-God are vast and ever unfolding. So mote it be! 
 
-## Frater ינרי 
-### Bavarian Illuminati
+### Frater ינרי 
+#### Bavarian Illuminati
