@@ -1,28 +1,21 @@
----
-description: Some graphic aids and information on the Tree of Life & The 32 Paths
-cover: ../.gitbook/assets/Gemini_Generated_Image_7k6ocz7k6ocz7k6o.jpg
-coverY: 0
----
-
 # 📓 Tree of Life Notes
 
 ## Reference Material
 
-{% file src="../.gitbook/assets/Wang - Qabalistic Tarot.pdf" %}
+
+
 
 ## [Mike Rawson](https://x.com/MikeRawson\_)'s Tree of Life
 
-<figure><img src="../.gitbook/assets/image (135).png" alt=""><figcaption></figcaption></figure>
+![image (135)](https://github.com/user-attachments/assets/f5b72284-ba87-471e-a9c8-8d620e711f13)
 
 ### Alternate Tree of Life
 
-<figure><img src="../.gitbook/assets/image (136).png" alt=""><figcaption></figcaption></figure>
+![image (136)](https://github.com/user-attachments/assets/48541bf9-8940-45bf-84d6-b22ff3b331eb)
 
 ## Hebrew Rose
 
-<figure><img src="../.gitbook/assets/image (137).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/Rose_Cross_Lamen.svg" alt=""><figcaption></figcaption></figure>
 
 ## Sephiroth
 
@@ -47,7 +40,8 @@ coverY: 0
 2. **💦** <mark style="color:blue;">🜄</mark> <mark style="color:blue;">**Mem (**</mark><mark style="color:blue;">מ</mark><mark style="color:blue;">**)**</mark> – “the two great lights . . . and the stars.” 1:16
 3. **🔥**<mark style="color:red;">🜂</mark> <mark style="color:red;">**Shin (**</mark><mark style="color:red;">שׁ</mark><mark style="color:red;">**)**</mark> – “the beast of the earth after its kind . . .” 1:25
 
-<figure><img src="../.gitbook/assets/image (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+![image (1) (1) (1)](https://github.com/user-attachments/assets/1dae8e67-d9cd-4503-a780-58747ab257a9)
+
 
 ## Doubles (Planets)
 
@@ -61,7 +55,8 @@ coverY: 0
 6. <mark style="color:orange;">**Resh (**</mark><mark style="color:orange;">ר, Sun ☉)</mark> – “that it was good” (the beasts of the earth) 1:25
 7. <mark style="color:blue;">**Tav (**</mark><mark style="color:blue;">ת, Saturn ♄)</mark> – “every thing that He had made, and, behold, it was very good.” 1:31
 
-<figure><img src="../.gitbook/assets/image (2) (1) (1).png" alt=""><figcaption></figcaption></figure>
+![image (2) (1) (1)](https://github.com/user-attachments/assets/92b7288c-8011-4947-8f30-9ab1fa45aba4)
+
 
 ## Elementals (Zodiac)
 
@@ -80,7 +75,8 @@ coverY: 0
 11. **Tzaddi** (צ, Aquarius ♒︎), – “blessed them \[male and female].” 1:28
 12. **Qooph** (ק, Pisces ♓︎) – “said: I have given you all . . .” 1:29\*
 
-<figure><img src="../.gitbook/assets/image (3) (1) (1).png" alt=""><figcaption></figcaption></figure>
+![image (3) (1) (1)](https://github.com/user-attachments/assets/532ec5e0-54fa-483a-ad25-47a4c583f22f)
+
 
 ## Full Paths Table
 
@@ -150,34 +146,34 @@ coverY: 0
 
 ### Flaming Sword Path
 
-<figure><img src="../.gitbook/assets/Pasted image 20240608132609.png" alt=""><figcaption></figcaption></figure>
+![Pasted image 20240608132609](https://github.com/user-attachments/assets/17c3f60c-9f30-4ab5-b052-c4e0b2fec2d1)
+
 
 ### The Pillars
 
-<figure><img src="../.gitbook/assets/Pasted image 20240608132631.png" alt=""><figcaption></figcaption></figure>
+![Pasted image 20240608132631](https://github.com/user-attachments/assets/1148da0e-3be2-488f-b911-872e8def7eb4)
+
 
 ### Soul (Spiritual) Layers
 
-<figure><img src="../.gitbook/assets/Pasted image 20240608132644.png" alt=""><figcaption></figcaption></figure>
+![Pasted image 20240608132644](https://github.com/user-attachments/assets/f9d3b85f-99bc-40b6-962c-62c78300fa8e)
+
 
 ### Attribution of Elementals
 
-<figure><img src="../.gitbook/assets/Pasted image 20240608132701.png" alt=""><figcaption></figcaption></figure>
+![Pasted image 20240608132701](https://github.com/user-attachments/assets/162f266d-6e60-4896-8901-88b617885870)
+
 
 ### The Four Worlds
 
-<figure><img src="../.gitbook/assets/Pasted image 20240608132739.png" alt=""><figcaption></figcaption></figure>
+![Pasted image 20240608132739](https://github.com/user-attachments/assets/0219c569-0140-405b-ba7b-6846070cedef)
+
 
 ### Universal Hexagram
 
-<figure><img src="../.gitbook/assets/Pasted image 20240608132722.png" alt=""><figcaption></figcaption></figure>
+![Pasted image 20240608132722](https://github.com/user-attachments/assets/6b30c8ed-552d-4c41-8aaf-ca41b166284f)
+
 
 ### Four Elements & Four Worlds
 
-<figure><img src="../.gitbook/assets/Pasted image 20240608132806.png" alt=""><figcaption></figcaption></figure>
-
-## Additional Tables
-
-{% content-ref url="../magick/tree-of-life-and-kabbalistic.md" %}
-[tree-of-life-and-kabbalistic.md](../magick/tree-of-life-and-kabbalistic.md)
-{% endcontent-ref %}
+![Pasted image 20240608132806](https://github.com/user-attachments/assets/8451d424-31b5-451f-90e1-0f48f543abb2)
