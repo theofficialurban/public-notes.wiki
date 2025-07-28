@@ -1,3 +1,7 @@
+# Links
+1. [View the Unlisted Series](https://www.youtube.com/playlist?list=PLRIiWpHT58JLYrgHMzHd87j03qHqspDz3)
+2. [NotebookLM Interactive Notebook](https://notebooklm.google.com/notebook/7018d79b-9a74-446b-b4db-c4aceec72333?authuser=1)
+
 # Briefing Document: "Declaration of Final World War" and Related Materials
 
 ## I. Overview
