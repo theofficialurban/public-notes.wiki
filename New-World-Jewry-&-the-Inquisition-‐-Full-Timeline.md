@@ -2,16 +2,16 @@
 
 This timeline details the significant events concerning Jewish communities and the Spanish and Portuguese Inquisitions in Latin America and the Caribbean, as described in the provided sources.
 
-**13th Century:**
+## **13th Century:**
 
 - **965:** The term "Marrano" (meaning "hog" or "swine") first appears in government records. By the 13th century, calling someone a Marrano was a criminal offense.
 
-**14th Century:**
+## **14th Century:**
 
 - **1369-1379:** King Enrique II prohibits Jews from bestowing Christian names on their offspring.
 - **1391:** Religious persecutions instigated by Ferran Martinez and Vincent Ferrer lead many Iberian Jews to flee to North Africa.
 
-**15th Century:**
+## **15th Century:**
 
 - **1405 (approx.):** Solomon Ha Levi (later Pablo de Santa Maria of Burgos), a chief rabbi, converts to Catholicism and writes "Scrutinium Scripturarum" against Judaism.
 - **1412:** Vincent Ferrer's crusade against Jews continues.
@@ -25,7 +25,7 @@ This timeline details the significant events concerning Jewish communities and t
 - **March 19, 1497:** Enforced baptism of Jews begins in Portugal on the first day of Passover. Many parents comply to retain their children; others commit suicide or infanticide.
 - **May 30, 1497:** King Manuel decrees New Christians are to remain undisturbed for 20 years, with no heresy proceedings against them.
 
-**16th Century:**
+## **16th Century:**
 
 - **1500:** Pedro Alvares Cabral discovers Brazil. Many Jews, including illegal immigrants, come to the West Indies and proceed to Tierra Firma (mainland).
 - **1502:** King Manuel leases Terra de Santa Cruz (Brazil) to Fernao Loronha, a Jewish merchant, representing a consortium, for 20 years.
@@ -59,7 +59,7 @@ This timeline details the significant events concerning Jewish communities and t
 - **1599:** Dutch admiral Piet Heyn unsuccessfully attempts to capture Callao, Peru.
 - **December 10, 1600:** Garci de Lucena is burned alive in Lima.
 
-**17th Century:**
+## **17th Century:**
 
 - **1601:** Portuguese New Christians (Jews) pay 200,000 ducats to King Philip III for "irrevocable permission" to go to Spanish and Portuguese colonies. Marianna de Carvajal is burned at the stake.
 - **1602:** The city of David in Panama is founded by Juan Lopez de Sequeira, believed to be a Jew.
@@ -141,7 +141,7 @@ This timeline details the significant events concerning Jewish communities and t
 - **1693:** Haham Lopez arrives in Curaçao, finds communal laxity. Many Italian Jews leave Curaçao for Venezuela.
 - **1697:** Second synagogue founded in Curaçao. Antonio Vieira dies in Brazil.
 
-**18th Century:**
+## **18th Century:**
 
 - **1703:** Larger "city" synagogue built in Curaçao.
 - **August 2, 1705:** Barbados House of Assembly levies a tax on Jews. Archbishop Cragnon's sermon to Jewish penitents in Lisbon.
@@ -175,7 +175,7 @@ This timeline details the significant events concerning Jewish communities and t
 - **1789:** David de la Mota is arrested in Cartagena for stating he is a Jew but released due to Danish citizenship.
 - **1795:** Raphael Cristiano Gil Rodriguez's last will requests Jewish burial rites.
 
-**19th Century:**
+## **19th Century:**
 
 - **1810-1825:** Latin American colonies achieve independence.
 - **1821:** Raphael Cristiano Gil Rodriguez freed by the new Mexican Army.
